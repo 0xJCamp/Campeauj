@@ -1,16 +1,38 @@
-## Hi there 👋
+# Jake Campeau (0xJCamp)
 
-<!--
-**Campeauj/Campeauj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity professional transitioning toward Offensive Security and Penetration Testing.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- OSCP (PEN-200)
+- Hack The Box
+- Active Directory
+- Python for Offensive Security
+- Networking Fundamentals
+
+## Certifications
+
+- Security+
+- CySA+
+- GPEN
+- OSCP (In Progress)
+
+## Learning Roadmap
+
+OSCP → OSEP → OSWE → OSED
+
+## Current Projects
+
+- Python Offensive Security Tools
+- Enumeration Methodology Notes
+- Active Directory Learning Lab
+- Networking Fundamentals
+
+## Connect With Me
+
+- Blog: https://hashnode.com/@0xJCamp
+- LinkedIn: https://linkedin.com/in/jacob-campeau
+
+## Philosophy
+
+Rooting boxes, breaking barriers, and learning how machines really work.
